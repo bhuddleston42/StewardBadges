@@ -12,8 +12,6 @@ For **World of Warcraft: Forever** (interface 16001).
 
 DaylightUI_Bags, ItemTree, BagSteward
 
-A LibDataBroker display such as Bazooka is needed to show broker controls.
-
 ## Controls
 
 Bag Steward settings control the evaluator and marks.
