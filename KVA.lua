@@ -1,0 +1,75 @@
+local mod = DaylightUI:GetModule("Bags")
+local bags = mod and mod.ns
+if not (bags and bags.ItemTree and bags.ItemTree.Paint and bags.ItemTree.Facts
+    and bags.Items and bags.Items.Parts and bags.Setting) then return end
+
+local colors = {
+    K = { 0.55, 0.95, 0.55 },
+    V = { 1, 0.82, 0.25 },
+    A = { 0.40, 0.86, 1 },
+    B = { 0.78, 0.64, 1 },
+}
+
+local function letterFor(facts, info, bag, slot)
+    return BagSteward.BadgeLetter(facts, info, bag, slot)
+end
+
+-- Daylight calls this painter on every slot fill and when ItemTree revises a
+-- verdict. Its Facts reader supplies the same cached result and excludes alts.
+-- Hooking the dot here also covers the bank and slots recycled for other items.
+local badges = setmetatable({}, { __mode = "k" })
+local records = setmetatable({}, { __mode = "k" })
+local function paint(button, info, bag)
+    records[button] = {info=info,bag=bag}
+    local parts = bags.Items.Parts(button)
+    if not parts then return end
+    local letter
+    if info and bags.Setting("itemTreeMarks") ~= false then
+        letter = letterFor(bags.ItemTree.Facts(info.itemID, info.hyperlink, bag), info, bag, button:GetID())
+    end
+
+    -- Only the built-in ItemTree dot is replaced. Its separate protection in
+    -- Daylight's junk seller and other plugins' corner widgets use other paths.
+    if parts.itDot then parts.itDot:Hide() end
+    if parts.itGlow then parts.itGlow:Hide() end
+    local badge = badges[button]
+    if not letter then
+        if badge then badge:Hide() end
+        return
+    end
+    if not badge then
+        badge = CreateFrame("Frame", nil, button)
+        badges[button] = badge
+        badge:SetSize(13, 13)
+        badge:SetFrameLevel(button:GetFrameLevel() + 3)
+        badge:EnableMouse(false)
+        local back = badge:CreateTexture(nil, "BACKGROUND")
+        back:SetAllPoints()
+        back:SetColorTexture(0.035, 0.045, 0.055, 0.9)
+        badge.text = badge:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+        badge.text:SetAllPoints()
+        badge.text:SetFont(STANDARD_TEXT_FONT, 11, "OUTLINE")
+    end
+    local occupied = (parts.lock and parts.lock:IsShown()) or (parts.set and parts.set:IsShown()) or false
+    if badge.occupied ~= occupied then
+        badge.occupied = occupied
+        badge:ClearAllPoints()
+        if occupied then
+            badge:SetPoint("RIGHT", button, "RIGHT", -2, 0)
+        else
+            badge:SetPoint("TOPRIGHT", button, "TOPRIGHT", -2, -2)
+        end
+    end
+    if badge.letter ~= letter then
+        badge.letter = letter
+        badge.text:SetText(letter)
+        badge.text:SetTextColor(unpack(colors[letter]))
+    end
+    badge:Show()
+end
+hooksecurefunc(bags.ItemTree, "Paint", paint)
+BagSteward.OnDecisionsChanged(function()
+    for button, record in pairs(records) do
+        if button:IsShown() then paint(button,record.info,record.bag) end
+    end
+end)

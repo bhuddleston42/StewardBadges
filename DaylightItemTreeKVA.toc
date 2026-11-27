@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Steward Badges for Daylight
+## Notes: Keep in bags, Vendor, Auction or Bank using the shared Steward evaluator.
+## Author: Baraius
+## Version: 1.2.0
+## Dependencies: DaylightUI_Bags, ItemTree, BagSteward
+
+KVA.lua
