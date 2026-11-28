@@ -1,24 +1,21 @@
 # Steward Badges for Daylight
 
-Show shared K/V/A/B decisions on Daylight bag slots.
+One compact letter on each Daylight bag stack, using the same item decision as Bag Steward and Mail Steward.
 
-For **World of Warcraft: Forever** (interface 16001).
+- **K** — Keep on this character.
+- **V** — Vendor.
+- **A** — Auction, after the shared configurable auction threshold.
+- **B** — Keep in the bank or with a bank alt.
 
-- One compact letter per carried stack: Keep, Vendor, Auction or Bank.
-- Uses the same evaluator as Bag Steward and Mail Steward.
-- Keeps independent gear-upgrade indicators and other bag-corner marks.
+The badge shares Bag Steward’s selected evaluator and manual choices, so it does not introduce a competing score. Independent gear-upgrade arrows and other bag-corner indicators are preserved.
 
-## Requirements
+## Requirements and setup
 
-DaylightUI_Bags, ItemTree, BagSteward
+For WoW Forever. Requires DaylightUI’s Bags module, ItemTree, and Bag Steward. Configure the evaluator and item decisions in Bag Steward. This companion only displays advice; it does not sell, delete or send items.
 
-## Controls
+[Bag Steward](https://www.curseforge.com/wow/addons/bag-steward) · [DaylightUI](https://www.curseforge.com/wow/addons/daylightui) · [ItemTree](https://www.curseforge.com/wow/addons/itemtree)
 
-Bag Steward settings control the evaluator and marks.
-
-## Installation
-
-Install through CurseForge or extract the ZIP into your Forever Interface/AddOns folder. Keep the packaged folder name `DaylightItemTreeKVA` unchanged; this also preserves existing saved settings. Enable the listed dependencies.
+[Source code](https://github.com/bhuddleston42/StewardBadges) · [Report an issue](https://github.com/bhuddleston42/StewardBadges/issues)
 
 ## Publishing
 
