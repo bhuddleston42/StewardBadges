@@ -8,6 +8,7 @@ local colors = {
     V = { 1, 0.82, 0.25 },
     A = { 0.40, 0.86, 1 },
     B = { 0.78, 0.64, 1 },
+    D = { 0.88, 0.45, 1 },
 }
 
 local function letterFor(facts, info, bag, slot)

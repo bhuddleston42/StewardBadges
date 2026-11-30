@@ -6,6 +6,7 @@ One compact letter on each Daylight bag stack, using the same item decision as B
 - **V** — Vendor.
 - **A** — Auction, after the shared configurable auction threshold.
 - **B** — Keep in the bank or with a bank alt.
+- **D** — Disenchant on this character when expected materials clear the shared gain threshold.
 
 The badge shares Bag Steward’s selected evaluator and manual choices, so it does not introduce a competing score. Independent gear-upgrade arrows and other bag-corner indicators are preserved.
 

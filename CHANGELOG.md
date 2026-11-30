@@ -1,3 +1,8 @@
+## 1.2.2
+
+- Display Bag Steward's new D (Disenchant) recommendation in a distinct purple badge.
+- Preserve the single-badge behavior and shared evaluation across both Stewards.
+
 ## 1.2.1
 
 - Prevent duplicate Steward route letters when Daylight also draws Bag Steward's Baganator-compatible widget.
