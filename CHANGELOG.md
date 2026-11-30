@@ -1,3 +1,9 @@
+## 1.2.1
+
+- Prevent duplicate Steward route letters when Daylight also draws Bag Steward's Baganator-compatible widget.
+- Keep one shared-evaluator badge through normal item paints, corner-widget refreshes and reused slots.
+- Preserve real Baganator badges, other plugins' indicators and the existing badge display setting.
+
 ## 1.2.0
 
 - Published the standalone Steward Badges for Daylight companion for WoW Forever.

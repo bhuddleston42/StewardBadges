@@ -23,6 +23,12 @@ local function paint(button, info, bag)
     records[button] = {info=info,bag=bag}
     local parts = bags.Items.Parts(button)
     if not parts then return end
+    -- Daylight also accepts Bag Steward's Baganator corner widget. This
+    -- companion owns the route letter on these slots; real Baganator is
+    -- unaffected, and its account-wide badge preference stays enabled.
+    local plugins = bags.Plugins
+    local duplicate = plugins and plugins.Widget and plugins.Widget(button, "bagsteward_route")
+    if duplicate then duplicate:Hide() end
     local letter
     if info and bags.Setting("itemTreeMarks") ~= false then
         letter = letterFor(bags.ItemTree.Facts(info.itemID, info.hyperlink, bag), info, bag, button:GetID())
@@ -68,6 +74,9 @@ local function paint(button, info, bag)
     badge:Show()
 end
 hooksecurefunc(bags.ItemTree, "Paint", paint)
+-- Corner-widget-only refreshes can otherwise reveal the duplicate again
+-- without running ItemTree.Paint. Repaint from the supplied current slot.
+if bags.Plugins and bags.Plugins.Paint then hooksecurefunc(bags.Plugins, "Paint", paint) end
 BagSteward.OnDecisionsChanged(function()
     for button, record in pairs(records) do
         if button:IsShown() then paint(button,record.info,record.bag) end

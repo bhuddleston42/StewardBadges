@@ -9,6 +9,8 @@ One compact letter on each Daylight bag stack, using the same item decision as B
 
 The badge shares Bag Steward’s selected evaluator and manual choices, so it does not introduce a competing score. Independent gear-upgrade arrows and other bag-corner indicators are preserved.
 
+When Daylight also accepts Bag Steward's Baganator corner widget, this companion keeps a single route badge on Daylight slots. Baganator badges remain enabled for characters using Baganator.
+
 ## Requirements and setup
 
 For WoW Forever. Requires DaylightUI’s Bags module, ItemTree, and Bag Steward. Configure the evaluator and item decisions in Bag Steward. This companion only displays advice; it does not sell, delete or send items.
