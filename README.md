@@ -2,6 +2,8 @@
 
 One compact badge on each Daylight bag stack, using the same item decision as Bag Steward and Mail Steward.
 
+![Item advice badges in Daylight bags](https://media.forgecdn.net/attachments/2352/760/daylight-stack-advice-png.png)
+
 - **K** — Keep on this character.
 - **V** — Vendor.
 - **A** — Auction, after the shared configurable auction threshold.
