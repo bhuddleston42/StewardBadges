@@ -1,3 +1,11 @@
+## 1.2.4
+
+- Show an envelope for eligible alt upgrades and a copper X for confirmed obsolete quest items.
+
+## 1.2.3
+
+- Display Bag Steward's confirmed obsolete quest-item recommendation as a distinct copper X. Keep one badge through item and plugin refreshes.
+
 ## 1.2.2
 
 - Display Bag Steward's new D (Disenchant) recommendation in a distinct purple badge.

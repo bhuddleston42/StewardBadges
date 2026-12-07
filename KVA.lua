@@ -9,10 +9,12 @@ local colors = {
     A = { 0.40, 0.86, 1 },
     B = { 0.78, 0.64, 1 },
     D = { 0.88, 0.45, 1 },
+    X = { 1, 0.50, 0.35 },
+    M = { 1, 1, 1 },
 }
 
 local function letterFor(facts, info, bag, slot)
-    return BagSteward.BadgeLetter(facts, info, bag, slot)
+    return BagSteward.BadgeLetter(facts, info, bag, slot, true)
 end
 
 -- Daylight calls this painter on every slot fill and when ItemTree revises a
@@ -69,8 +71,8 @@ local function paint(button, info, bag)
     end
     if badge.letter ~= letter then
         badge.letter = letter
-        badge.text:SetText(letter)
-        badge.text:SetTextColor(unpack(colors[letter]))
+        badge.text:SetText(BagSteward.BadgeSymbol and BagSteward.BadgeSymbol(letter) or letter)
+        badge.text:SetTextColor(unpack(colors[letter] or colors.M))
     end
     badge:Show()
 end
