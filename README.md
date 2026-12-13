@@ -8,7 +8,7 @@ One compact badge on each Daylight bag stack, using the same item decision as Ba
 - **V** — Vendor.
 - **A** — Auction, after the shared configurable auction threshold.
 - **B** — Keep in the bank or with a bank alt.
-- **Envelope** — Send a bag upgrade to a named alt. Bag Steward shows the recipient and slot gain in its Send to alt filter.
+- **M** — Mail an upgrade to an alt. Bag Steward’s Send to alt filter shows who can use it and why.
 - **D** — Disenchant on this character when expected materials clear the shared gain threshold.
 - **X** — Obsolete quest item: all known quest uses are completed and no remaining use is known. Bag Steward recommends Vendor when valuable, otherwise Discard / Make room. Caveated leftovers keep their ordinary badges.
 

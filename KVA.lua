@@ -56,7 +56,7 @@ local function paint(button, info, bag)
         back:SetAllPoints()
         back:SetColorTexture(0.035, 0.045, 0.055, 0.9)
         badge.text = badge:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
-        badge.text:SetAllPoints()
+        badge.text:SetPoint("CENTER", badge, "CENTER")
         badge.text:SetFont(STANDARD_TEXT_FONT, 11, "OUTLINE")
     end
     local occupied = (parts.lock and parts.lock:IsShown()) or (parts.set and parts.set:IsShown()) or false
@@ -72,6 +72,7 @@ local function paint(button, info, bag)
     if badge.letter ~= letter then
         badge.letter = letter
         badge.text:SetText(BagSteward.BadgeSymbol and BagSteward.BadgeSymbol(letter) or letter)
+        badge:SetWidth(math.max(13, math.ceil(badge.text:GetStringWidth()) + 4))
         badge.text:SetTextColor(unpack(colors[letter] or colors.M))
     end
     badge:Show()

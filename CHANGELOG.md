@@ -1,3 +1,7 @@
+## 1.2.5
+
+- Size each badge to its text so the alt-mail marker stays readable on Daylight bag slots.
+
 ## 1.2.4
 
 - Show an envelope for eligible alt upgrades and a copper X for confirmed obsolete quest items.
