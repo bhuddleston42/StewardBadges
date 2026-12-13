@@ -1,7 +1,7 @@
 local mod = DaylightUI:GetModule("Bags")
 local bags = mod and mod.ns
 if not (bags and bags.ItemTree and bags.ItemTree.Paint and bags.ItemTree.Facts
-    and bags.Items and bags.Items.Parts and bags.Setting) then return end
+    and bags.Items and bags.Items.Parts and bags.Setting and bags.Saved and bags.Saved.Is) then return end
 
 local colors = {
     K = { 0.55, 0.95, 0.55 },
@@ -33,7 +33,7 @@ local function paint(button, info, bag)
     local duplicate = plugins and plugins.Widget and plugins.Widget(button, "bagsteward_route")
     if duplicate then duplicate:Hide() end
     local letter
-    if info and bags.Setting("itemTreeMarks") ~= false then
+    if info and not bags.Saved.Is(bag) and bags.Setting("itemTreeMarks") ~= false then
         letter = letterFor(bags.ItemTree.Facts(info.itemID, info.hyperlink, bag), info, bag, button:GetID())
     end
 

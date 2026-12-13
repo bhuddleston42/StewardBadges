@@ -1,6 +1,6 @@
 # Steward Badges for Daylight
 
-One compact badge on each Daylight bag stack, using the same item decision as Bag Steward and Mail Steward.
+See what to do with each stack in your current character's Daylight bags and bank. The letter comes from the same plan that Bag Steward and Mail Steward use.
 
 ![Item advice badges in Daylight bags](https://media.forgecdn.net/attachments/2352/760/daylight-stack-advice-png.png)
 
@@ -8,9 +8,9 @@ One compact badge on each Daylight bag stack, using the same item decision as Ba
 - **V** — Vendor.
 - **A** — Auction, after the shared configurable auction threshold.
 - **B** — Keep in the bank or with a bank alt.
-- **M** — Mail an upgrade to an alt. Bag Steward’s Send to alt filter shows who can use it and why.
+- **M** — Mail to an alt. Bag Steward shows the recipient and why they need the item.
 - **D** — Disenchant on this character when expected materials clear the shared gain threshold.
-- **X** — Obsolete quest item: all known quest uses are completed and no remaining use is known. Bag Steward recommends Vendor when valuable, otherwise Discard / Make room. Caveated leftovers keep their ordinary badges.
+- **X** — A leftover from a completed quest. Once all known uses are finished, sell it if a vendor will pay for it or discard it when you need room.
 
 The badge shares Bag Steward’s selected evaluator and manual choices, so it does not introduce a competing score. Independent gear-upgrade arrows and other bag-corner indicators are preserved.
 

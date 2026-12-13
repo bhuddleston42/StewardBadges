@@ -1,3 +1,7 @@
+## 1.2.6
+
+- Viewing an alt's saved bag or bank now hides the active character's Keep badge. Returning to your own bag restores its badge.
+
 ## 1.2.5
 
 - Size each badge to its text so the alt-mail marker stays readable on Daylight bag slots.
@@ -28,4 +32,3 @@
 - Uses the same evaluator as Bag Steward and Mail Steward.
 - Keeps independent gear-upgrade indicators and other bag-corner marks.
 - Added stable GitHub-tag releases and automated package validation.
-
