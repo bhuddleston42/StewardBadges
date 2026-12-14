@@ -2,7 +2,7 @@
 ## Title: Steward Badges for Daylight
 ## Notes: Shared Bag Steward badges for Keep, Vendor, Auction, Bank, Disenchant, obsolete quests and mailing alt upgrades.
 ## Author: Baraius
-## Version: 1.2.6
+## Version: 1.2.7
 ## X-Curse-Project-ID: 1836130
 ## Dependencies: DaylightUI_Bags, ItemTree, BagSteward
 

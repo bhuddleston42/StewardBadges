@@ -1,3 +1,10 @@
+-- Bag Steward draws the badges itself on current versions. The code below
+-- supports players who update this companion first.
+if BagSteward.UseDaylightBadges then
+    BagSteward.UseDaylightBadges()
+    return
+end
+
 local mod = DaylightUI:GetModule("Bags")
 local bags = mod and mod.ns
 if not (bags and bags.ItemTree and bags.ItemTree.Paint and bags.ItemTree.Facts
@@ -32,9 +39,9 @@ local function paint(button, info, bag)
     local plugins = bags.Plugins
     local duplicate = plugins and plugins.Widget and plugins.Widget(button, "bagsteward_route")
     if duplicate then duplicate:Hide() end
-    local letter
+    local letter,split
     if info and not bags.Saved.Is(bag) and bags.Setting("itemTreeMarks") ~= false then
-        letter = letterFor(bags.ItemTree.Facts(info.itemID, info.hyperlink, bag), info, bag, button:GetID())
+        letter,split = letterFor(bags.ItemTree.Facts(info.itemID, info.hyperlink, bag), info, bag, button:GetID())
     end
 
     -- Only the built-in ItemTree dot is replaced. Its separate protection in
@@ -69,9 +76,10 @@ local function paint(button, info, bag)
             badge:SetPoint("TOPRIGHT", button, "TOPRIGHT", -2, -2)
         end
     end
-    if badge.letter ~= letter then
-        badge.letter = letter
-        badge.text:SetText(BagSteward.BadgeSymbol and BagSteward.BadgeSymbol(letter) or letter)
+    if badge.letter ~= letter or badge.split ~= split then
+        badge.letter,badge.split = letter,split
+        local symbol = BagSteward.BadgeSymbol and BagSteward.BadgeSymbol(letter) or letter
+        badge.text:SetText(symbol..(split and "+" or ""))
         badge:SetWidth(math.max(13, math.ceil(badge.text:GetStringWidth()) + 4))
         badge.text:SetTextColor(unpack(colors[letter] or colors.M))
     end

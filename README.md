@@ -1,5 +1,7 @@
 # Steward Badges for Daylight
 
+Daylight bag and bank badges are included in **Bag Steward 0.7.0 and later**. Install Bag Steward for new setups. If you already use both addons, update them in either order. Once Bag Steward is current, you can remove this companion and keep your existing badge preferences and item decisions. [Get Bag Steward](https://www.curseforge.com/wow/addons/bag-steward)
+
 See what to do with each stack in your current character's Daylight bags and bank. The letter comes from the same plan that Bag Steward and Mail Steward use.
 
 ![Item advice badges in Daylight bags](https://media.forgecdn.net/attachments/2352/760/daylight-stack-advice-png.png)
@@ -16,7 +18,7 @@ The badge shares Bag Steward’s selected evaluator and manual choices, so it do
 
 When Daylight also accepts Bag Steward's Baganator corner widget, this companion keeps a single route badge on Daylight slots. Baganator badges remain enabled for characters using Baganator.
 
-## Requirements and setup
+## Setup with older Bag Steward versions
 
 For WoW Forever. Requires DaylightUI’s Bags module, ItemTree, and Bag Steward. Configure the evaluator and item decisions in Bag Steward. This companion only displays advice; it does not sell, delete or send items.
 

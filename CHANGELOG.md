@@ -1,3 +1,7 @@
+## 1.2.7
+
+- Hands Daylight badge drawing to Bag Steward 0.7.0 when available. Earlier Bag Steward versions can continue using the companion renderer.
+
 ## 1.2.6
 
 - Viewing an alt's saved bag or bank now hides the active character's Keep badge. Returning to your own bag restores its badge.
