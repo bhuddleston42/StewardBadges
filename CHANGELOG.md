@@ -1,6 +1,8 @@
 ## 1.2.7
 
-- Hands Daylight badge drawing to Bag Steward 0.7.0 when available. Earlier Bag Steward versions can continue using the companion renderer.
+### Improved
+
+- Bag Steward 0.7.0 and later can draw your Daylight badges. Steward Badges still draws them with earlier versions.
 
 ## 1.2.6
 
